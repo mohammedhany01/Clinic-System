@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZEROX CLINIC | Exceptional Dental Care</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    {% load static %}
+    <link rel="stylesheet" href='/static/css/style.css'>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                ZEROX<span>CLINIC.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Treatments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="/login/" class="login-link">Login</a>
+                    <a href="/register/" class="btn-gold">Book a Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <span class="eyebrow">EXCELLENCE IN DENTAL CARE</span>
+
+                    <h1>
+                        The Art of a<br>
+                        <span>Beautiful Smile.</span>
+                    </h1>
+
+                    <p>
+                        Discover a new standard of dental care.
+                        Exceptional expertise, thoughtful treatment,
+                        and a smile designed around you.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="/register/" class="btn-gold">Book Your Appointment <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#services" class="text-link">Explore Treatments</a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span class="note-icon"><i class="fa-solid fa-check"></i></span>
+                        Personalized care. Exceptional results.
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <img
+                            src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1200"
+                            alt="Modern dental care">
+
+                        <div class="hero-caption">
+                            <span>01 / 03</span>
+                            <p>Confidence begins with your smile.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro section-space" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <span class="eyebrow">WELCOME TO ZEROX CLINIC</span>
+                    <h2>Care Beyond<br>Expectations.</h2>
+                </div>
+
+                <div class="col-lg-7">
+                    <p>
+                        Your smile deserves more than ordinary care.
+                        At ZEROX CLINIC, we bring together professional
+                        experience, modern techniques, and a patient-first
+                        approach to make every visit comfortable.
+                    </p>
+                    <a href="#services" class="text-link">Discover Our Approach <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section-space" id="services">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">OUR EXPERTISE</span>
+                    <h2>Thoughtful Care.<br>Beautiful Results.</h2>
+                </div>
+                <a href="/register/" class="text-link">Book a Consultation <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-tooth"></i></div>
+                        <span>01</span>
+                        <h3>Teeth Cleaning</h3>
+                        <p>Professional cleaning for a healthier, brighter smile.</p>
+                        <a href="/register/">Book Treatment <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-teeth"></i></div>
+                        <span>02</span>
+                        <h3>Dental Care</h3>
+                        <p>Personalized dental examinations and treatment plans.</p>
+                        <a href="/register/">Book Treatment <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <span>03</span>
+                        <h3>Teeth Whitening</h3>
+                        <p>Professional care to help reveal your natural smile.</p>
+                        <a href="/register/">Book Treatment <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment CTA -->
+    <section class="appointment-cta section-space">
+        <div class="container">
+            <div class="cta-content">
+                <span class="eyebrow">YOUR JOURNEY STARTS HERE</span>
+                <h2>A Smile Worth<br>Sharing.</h2>
+                <p>Take the first step towards a healthier, more confident smile.</p>
+                <a href="/register/" class="btn-dark">Schedule Your Visit <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section-space" id="contact">
+        <div class="container text-center">
+            <span class="eyebrow">WE ARE HERE FOR YOU</span>
+            <h2>Let's Talk About Your Smile.</h2>
+            <p>Have a question? Our team is ready to help.</p>
+            <a href="mailto:info@zeroxclinic.com" class="text-link">Contact Our Team <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center gy-3">
+                <div class="col-md-6">
+                    <a class="footer-brand" href="/">ZEROX<span>CLINIC.</span></a>
+                    <p>Exceptional care. Naturally beautiful smiles.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <span>© 2026 ZEROX CLINIC. All Rights Reserved.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
