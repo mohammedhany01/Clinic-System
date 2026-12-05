@@ -1,5 +1,9 @@
 # Clinic System
 
+![Clinic-System live site](https://github.com/user-attachments/assets/e234bfe2-7548-4719-9ffa-afe38645292f)
+
+**Live demo:** https://clinic-system-h669.onrender.com
+
 A clinic management web app built with Django and Django REST Framework. Patients can book appointments with doctors, and services, doctor schedules and price offers are managed through a REST API and an admin panel.
 
 ## Features
